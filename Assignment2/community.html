@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health tips | MedExplain Rural</title>
+  
+  <link rel="stylesheet" href="medexplain.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="layout">
+
+    
+    <aside class="sidebar">
+      <a class="brand" href="index.html">MedExplain <span>Rural</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="upload.html">Upload</a>
+        <a href="results.html">Results</a>
+        <a href="community.html" class="active" aria-current="page">Community</a>
+      </nav>
+      <div class="sidebar-help">
+        <h2>Have a question?</h2>
+        <p>Write it down before you visit a health worker.</p>
+        <a href="community.html#questions">Prepare a question</a>
+      </div>
+    </aside>
+
+    
+    <main class="content" id="main">
+      <header class="page-top">
+        <p>Health tips</p>
+      </header>
+
+      <section>
+        <p class="eyebrow">Everyday health information</p>
+        <h1>Small things to know about health</h1>
+        <p>Short examples for families and caregivers. Ask a health worker if you need advice about your own health.</p>
+      </section>
+      <nav class="topic-links" aria-label="Health topics">
+        <a href="#nutrition">Nutrition</a>
+        <a href="#mother-child">Mother &amp; Child</a>
+        <a href="#diabetes">Diabetes</a>
+        <a href="#first-aid">First aid</a>
+      </nav>
+
+      <div class="community-grid">
+        <div>
+          <article class="card tip" id="nutrition">
+            <img src="nutrition.png" alt="Illustration of foods for a varied diet" width="210" height="168">
+            <div>
+              <p class="eyebrow">Nutrition</p>
+              <h2>Eating for iron</h2>
+              <p>Some everyday foods contain iron, which the body needs to make healthy blood.</p>
+              <details>
+                <summary>Read more</summary>
+                <p>Beans, lentils, meat and leafy green vegetables contain iron. If you feel unwell, ask a health worker whether you need a check-up.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card tip" id="mother-child">
+            <img src="mother-child.png" alt="Illustration of a parent and child" width="210" height="168">
+            <div>
+              <p class="eyebrow">Mother &amp; Child</p>
+              <h2>Safe pregnancy basics</h2>
+              <p>Go to pregnancy check-ups and ask for help when something feels wrong.</p>
+              <details>
+                <summary>Read more</summary>
+                <p>Check-ups help a health worker care for the pregnant person and baby. Get medical help quickly for severe or worrying symptoms.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card tip" id="diabetes">
+            <img src="diabetes.png" alt="Illustration of a blood sugar meter" width="210" height="168">
+            <div>
+              <p class="eyebrow">Diabetes</p>
+              <h2>Understanding blood sugar</h2>
+              <p>Blood sugar results can depend on when you last ate.</p>
+              <details>
+                <summary>Read more</summary>
+                <p>Some blood sugar tests are taken after not eating for a set time. Ask the health worker which test you had and what the number means.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card tip" id="first-aid">
+            <img src="first-aid.png" alt="Illustration of a first aid box" width="210" height="168">
+            <div>
+              <p class="eyebrow">First aid</p>
+              <h2>Burns: first steps</h2>
+              <p>Cool a small burn with clean, cool running water. Know when to get help.</p>
+              <details>
+                <summary>Read more</summary>
+                <p>Do not put butter, oil or toothpaste on a burn. Get medical help for a large or deep burn, or a burn on the face or hands.</p>
+              </details>
+            </div>
+          </article>
+          <p class="small">These tips are general information. A health worker can advise you about your own health.</p>
+        </div>
+
+        <aside>
+          <section class="card">
+            <h2>Find a clinic</h2>
+            <p>Choose a district to look for clinics on Google Maps.</p>
+            <form action="https://www.google.com/maps/search/" method="get" target="_blank" rel="noopener noreferrer">
+              <input type="hidden" name="api" value="1">
+              <label for="district">District</label>
+              <select id="district" name="query">
+                <option value="clinics in Islamabad Pakistan">Islamabad</option>
+                <option value="clinics in Rawalpindi Pakistan">Rawalpindi</option>
+                <option value="clinics in Karachi Pakistan">Karachi</option>
+              </select>
+              <button class="button" type="submit">Search on Google Maps</button>
+            </form>
+            <p class="small">This opens Google Maps and needs internet. Please check clinic details before you travel.</p>
+          </section>
+
+          <section class="card" id="questions">
+            <h2>Prepare a question</h2>
+            <p>Write a question to take with you. It stays on this device and is not sent.</p>
+            <form action="community.html#questions" method="get">
+              <label for="question">What do you want to ask the health worker?</label>
+              <textarea id="question" rows="5" placeholder="Write your question here..."></textarea>
+              <button class="button secondary" type="reset">Clear question</button>
+            </form>
+            <p class="small">Copy your text manually before leaving this page.</p>
+          </section>
+        </aside>
+      </div>
+
+      <footer>
+        <p>MedExplain Rural is a learning demonstration. It cannot replace advice from a doctor or health worker.</p>
+        <a href="index.html#about">About</a>
+        <a href="index.html#privacy">Privacy</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

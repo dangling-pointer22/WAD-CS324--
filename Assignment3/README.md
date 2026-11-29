@@ -45,7 +45,7 @@ Assignment3/
 
 | Roll No. | Name | Role (Leader / Member) | Vercel URL | GitHub URL |
 | --- | --- | --- | --- | --- |
-| 038 | Haris | Leader / Member | _Add your Vercel URL after deployment_ | _Add your GitHub URL after pushing_ |
+| 038 | Haris | Leader / Member |https://medexplainer-six.vercel.app | _Add your GitHub URL after pushing_ |
 | 047 | Ali | Member | _Add Vercel URL after deployment_ | _Add GitHub URL after pushing_ |
 | 009 | Humaira | Member | _Add Vercel URL after deployment_ | _Add GitHub URL after pushing_ |
 
